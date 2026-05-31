@@ -1,0 +1,114 @@
+@baseUrl = http://localhost:5001/api
+
+### Health
+GET {{baseUrl}}/health
+
+### Auth - Register
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{
+  "name": "Test User",
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Auth - Login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Auth - Profile
+GET {{baseUrl}}/auth/profile
+
+### Auth - Logout
+POST {{baseUrl}}/auth/logout
+
+### Expenses - Get All
+GET {{baseUrl}}/expenses
+
+### Expenses - Create
+POST {{baseUrl}}/expenses
+Content-Type: application/json
+
+{
+  "title": "Office lunch",
+  "amount": 450,
+  "category": "Food",
+  "date": "2026-05-15T00:00:00.000Z",
+  "paymentMethod": "UPI",
+  "notes": "Team meeting lunch"
+}
+
+### Expenses - Update
+PUT {{baseUrl}}/expenses/PUT_EXPENSE_ID_HERE
+Content-Type: application/json
+
+{
+  "title": "Updated office lunch",
+  "amount": 500,
+  "category": "Food",
+  "paymentMethod": "Card",
+  "notes": "Updated amount"
+}
+
+### Expenses - Delete
+DELETE {{baseUrl}}/expenses/PUT_EXPENSE_ID_HERE
+
+### Income - Get All
+GET {{baseUrl}}/income
+
+### Income - Create
+POST {{baseUrl}}/income
+Content-Type: application/json
+
+{
+  "source": "Monthly salary",
+  "amount": 75000,
+  "date": "2026-05-01T00:00:00.000Z",
+  "taxable": true
+}
+
+### Income - Update
+PUT {{baseUrl}}/income/PUT_INCOME_ID_HERE
+Content-Type: application/json
+
+{
+  "source": "Monthly salary",
+  "amount": 80000,
+  "taxable": true
+}
+
+### Income - Delete
+DELETE {{baseUrl}}/income/PUT_INCOME_ID_HERE
+
+### Budget - Get All
+GET {{baseUrl}}/budget
+
+### Budget - Create
+POST {{baseUrl}}/budget
+Content-Type: application/json
+
+{
+  "category": "Food",
+  "limit": 5000,
+  "spent": 3200,
+  "month": "May 2026"
+}
+
+### Tax - Calculate
+POST {{baseUrl}}/tax/calculate
+Content-Type: application/json
+
+{
+  "annualIncome": 900000,
+  "deductions": 150000,
+  "regime": "new"
+}
+
+### Tax - History
+GET {{baseUrl}}/tax/history

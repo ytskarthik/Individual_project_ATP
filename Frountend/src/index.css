@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --color-text: #e5eef9;
+  --color-bg-start: #08111f;
+  --color-bg-mid: #0e1726;
+  --color-bg-end: #101726;
+  --accent: #8fb7ff;
+  --accent-2: #a78bfa;
+  --glass: rgba(8, 15, 28, 0.72);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top, rgba(42, 82, 152, 0.45), transparent 34%),
+    linear-gradient(180deg, var(--color-bg-start) 0%, var(--color-bg-mid) 48%, var(--color-bg-end) 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+ .app-shell {
+   min-height: 100vh;
+   padding: 24px;
+ }
+
+ .app-header {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 16px;
+   margin-bottom: 32px;
+   padding: 20px 24px;
+   border: 1px solid rgba(255, 255, 255, 0.12);
+   border-radius: 20px;
+   background: rgba(8, 15, 28, 0.72);
+   backdrop-filter: blur(16px);
+ }
+
+ .app-kicker {
+   margin: 0 0 6px;
+   color: #8fb7ff;
+   font-size: 0.78rem;
+   letter-spacing: 0.16em;
+   text-transform: uppercase;
+ }
+
+ .app-header h1 {
+   margin: 0;
+   font-size: clamp(1.4rem, 2vw, 2rem);
+ }
+
+ .app-nav {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 12px;
+ }
+
+ .app-nav a {
+   padding: 10px 14px;
+   border-radius: 999px;
+   border: 1px solid rgba(255, 255, 255, 0.12);
+   background: rgba(255, 255, 255, 0.03);
+ }
+
+ .page-card {
+   max-width: 960px;
+   margin: 0 auto;
+   padding: 28px;
+   border-radius: 24px;
+   border: 1px solid rgba(255, 255, 255, 0.12);
+   background: rgba(10, 18, 34, 0.72);
+   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+ }
+
+ .page-card h2 {
+   margin-top: 0;
+ }
